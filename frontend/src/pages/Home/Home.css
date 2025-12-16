@@ -1,0 +1,42 @@
+.home .hero {
+  background: url('https://via.placeholder.com/1400x400?text=Hero+Banner') center/cover no-repeat;
+  padding: 80px 20px;
+  text-align: center;
+  color: #342727;
+  animation: fadeIn 1s ease-in;
+}
+
+.home .hero h1 {
+  font-size: 3em;
+  margin: 0;
+}
+
+.home .hero p {
+  font-size: 1.5em;
+  margin: 10px 0;
+}
+
+.home .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  .home .hero {
+    padding: 40px 20px;
+  }
+
+  .home .hero h1 {
+    font-size: 2em;
+  }
+
+  .home .hero p {
+    font-size: 1.2em;
+  }
+
+  .home .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
